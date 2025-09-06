@@ -1,0 +1,28 @@
+{
+  "name": "readvalue",
+  "version": "1.0.0",
+  "description": "Turn the reports you're reading into value insights",
+  "main": "index.js",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "autoprefixer": "^10.4.21",
+    "html2canvas": "^1.4.1",
+    "lucide-react": "^0.542.0",
+    "next": "^15.5.2",
+    "openai": "^5.19.1",
+    "pdf-parse": "^1.1.1",
+    "pdfjs-dist": "^5.4.149",
+    "postcss": "^8.5.6",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1",
+    "react-dropzone": "^14.3.8",
+    "tailwindcss": "^4.1.13"
+  }
+}
